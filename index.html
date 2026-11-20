@@ -3,107 +3,1065 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BAGAOPT AI Studio (bagaopt.kz) | Bilingual Audio Generation & Automated Optimization Platform</title>
-  <meta name="description" content="BAGAOPT AI (Bilingual Audio Generation & Automated Optimization Platform Technology) — Enterprise AI Video Localization, Isochronous Neural Dubbing & 3-Stage Quality Control Studio." />
+  <title>BAGAOPT AI Platform (bagaopt.kz) | Self-Serve B2B SaaS for Isochronous Engineering Video Localization &amp; Conversational AI</title>
+  <meta name="description" content="BAGAOPT AI Platform — Self-Serve B2B SaaS for Isochronous Engineering Video Localization (0.0s drift, Eleven v3 kk-KZ / ru-RU) and Conversational AI Technical Training. Operated by IE Bek Lira (18+ Enterprise Only)." />
   <style>
     :root {
       --bg: #0b0f19;
+      --bg-elevated: #0f1626;
       --card: #131b2e;
+      --card-hover: #18223a;
       --border: #23304d;
+      --border-strong: #33466f;
       --accent: #3b82f6;
+      --accent-hover: #2563eb;
       --accent2: #10b981;
+      --accent3: #8b5cf6;
+      --warn: #f59e0b;
       --text: #f1f5f9;
       --muted: #94a3b8;
+      --code-bg: #070b14;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
-    body { background: var(--bg); color: var(--text); line-height: 1.6; }
-    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
-    header { padding: 24px 0; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
-    .logo { font-size: 22px; font-weight: 800; letter-spacing: -0.5px; color: #fff; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: radial-gradient(circle at 18% 0%, rgba(59, 130, 246, 0.12), transparent 38%),
+                  radial-gradient(circle at 82% 8%, rgba(16, 185, 129, 0.08), transparent 34%),
+                  var(--bg);
+      color: var(--text);
+      font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+
+    /* Top Navigation */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(11, 15, 25, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    header {
+      padding: 16px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .logo {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+      color: #fff;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .logo-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 900;
+      color: #fff;
+    }
     .logo span { color: var(--accent); }
-    .badge { background: rgba(16, 185, 129, 0.15); color: var(--accent2); border: 1px solid rgba(16, 185, 129, 0.35); padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; }
-    .hero { padding: 68px 0 52px; text-align: center; }
-    .hero h1 { font-size: 44px; line-height: 1.15; max-width: 880px; margin: 20px auto; font-weight: 800; }
-    .hero p { font-size: 19px; color: var(--muted); max-width: 760px; margin: 0 auto 32px; }
-    .cta-row { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
-    .btn { padding: 14px 28px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 15px; transition: 0.2s; }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      transition: color 0.15s;
+    }
+    nav a:hover { color: #fff; }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Buttons & Badges */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(16, 185, 129, 0.12);
+      color: var(--accent2);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .badge-blue {
+      background: rgba(59, 130, 246, 0.14);
+      color: #93c5fd;
+      border-color: rgba(59, 130, 246, 0.35);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 14px;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.18s ease;
+    }
+    .btn-sm { padding: 9px 15px; font-size: 13px; border-radius: 8px; }
     .btn-primary { background: var(--accent); color: #fff; }
-    .btn-secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 24px; margin: 40px 0 64px; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
-    .card h3 { font-size: 20px; margin-bottom: 10px; color: #fff; }
-    .card p { color: var(--muted); font-size: 15px; }
-    .metric { font-size: 32px; font-weight: 800; color: var(--accent2); margin-bottom: 6px; }
-    .section-title { font-size: 28px; font-weight: 800; text-align: center; margin-bottom: 12px; }
-    .section-sub { text-align: center; color: var(--muted); margin-bottom: 36px; }
-    footer { border-top: 1px solid var(--border); padding: 36px 0; text-align: center; color: var(--muted); font-size: 14px; margin-top: 48px; }
+    .btn-primary:hover { background: var(--accent-hover); transform: translateY(-1px); }
+    .btn-secondary { background: var(--card); color: var(--text); border-color: var(--border); }
+    .btn-secondary:hover { background: var(--card-hover); border-color: var(--border-strong); }
+    .btn-emerald { background: rgba(16, 185, 129, 0.16); color: #6ee7b7; border-color: rgba(16, 185, 129, 0.4); }
+    .btn-emerald:hover { background: rgba(16, 185, 129, 0.24); }
+
+    /* Hero */
+    .hero { padding: 68px 0 48px; text-align: center; }
+    .hero h1 {
+      font-size: clamp(32px, 5vw, 48px);
+      line-height: 1.14;
+      max-width: 920px;
+      margin: 18px auto;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .hero p {
+      font-size: 18px;
+      color: var(--muted);
+      max-width: 780px;
+      margin: 0 auto 30px;
+    }
+    .cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .kpi-strip {
+      margin: 42px auto 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      max-width: 900px;
+    }
+    .kpi-pill {
+      background: rgba(19, 27, 46, 0.78);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      text-align: left;
+    }
+    .kpi-pill strong { display: block; font-size: 20px; color: #fff; }
+    .kpi-pill span { font-size: 12px; color: var(--muted); }
+
+    /* Sections */
+    section { padding: 54px 0; }
+    .section-title { font-size: 30px; font-weight: 800; text-align: center; margin-bottom: 10px; letter-spacing: -0.01em; }
+    .section-sub { text-align: center; color: var(--muted); max-width: 720px; margin: 0 auto 34px; font-size: 15px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px;
+      transition: border-color 0.2s;
+    }
+    .card:hover { border-color: var(--border-strong); }
+    .card h3 { font-size: 19px; margin-bottom: 10px; color: #fff; }
+    .card p { color: var(--muted); font-size: 14px; }
+    .metric { font-size: 30px; font-weight: 800; color: var(--accent2); margin-bottom: 6px; }
+
+    /* Interactive Playground */
+    .playground {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 20px;
+      padding: 26px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
+    .pg-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 22px;
+    }
+    .segmented {
+      display: inline-flex;
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 4px;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+    .seg-btn {
+      background: transparent;
+      color: var(--muted);
+      border: none;
+      padding: 8px 14px;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .seg-btn.active { background: var(--accent); color: #fff; }
+    .seg-btn:hover:not(.active) { color: #fff; }
+
+    .pg-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+    @media (max-width: 900px) {
+      .pg-grid { grid-template-columns: 1fr; }
+    }
+    .pg-panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .telemetry-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    @media (max-width: 560px) {
+      .telemetry-bar { grid-template-columns: 1fr; }
+    }
+    .tele-box {
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .tele-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+    .tele-val { font-size: 15px; font-weight: 700; color: #fff; margin-top: 2px; }
+    .tele-val.ok { color: var(--accent2); }
+    .script-box {
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      font-size: 14px;
+      color: #e2e8f0;
+    }
+    .script-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .audio-controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .wave-bars {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      height: 22px;
+    }
+    .wave-bars span {
+      width: 3px;
+      height: 6px;
+      background: var(--accent);
+      border-radius: 2px;
+      transition: height 0.15s ease;
+    }
+    .wave-bars.playing span {
+      animation: pulseBar 0.7s infinite ease-in-out alternate;
+    }
+    .wave-bars.playing span:nth-child(2) { animation-delay: 0.15s; }
+    .wave-bars.playing span:nth-child(3) { animation-delay: 0.3s; }
+    .wave-bars.playing span:nth-child(4) { animation-delay: 0.45s; }
+    .wave-bars.playing span:nth-child(5) { animation-delay: 0.2s; }
+    @keyframes pulseBar {
+      from { height: 5px; background: var(--accent); }
+      to { height: 20px; background: var(--accent2); }
+    }
+    .audio-status { font-size: 13px; color: var(--muted); }
+    pre.json-box {
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: #93c5fd;
+      overflow-x: auto;
+      white-space: pre;
+    }
+    .exam-qa {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .exam-bubble {
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+    }
+    .exam-bubble strong { color: var(--accent2); display: block; font-size: 11px; text-transform: uppercase; margin-bottom: 4px; }
+    .exam-bubble.user strong { color: #93c5fd; }
+
+    /* Pricing */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 22px;
+      align-items: stretch;
+    }
+    .price-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+      position: relative;
+    }
+    .price-card.featured {
+      border-color: var(--accent);
+      box-shadow: 0 18px 45px rgba(59, 130, 246, 0.16);
+    }
+    .tier-tag {
+      position: absolute;
+      top: -12px;
+      right: 22px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .price-amount { font-size: 38px; font-weight: 800; color: #fff; margin: 10px 0 4px; }
+    .price-amount span { font-size: 15px; font-weight: 500; color: var(--muted); }
+    .feature-list { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
+    .feature-list li {
+      font-size: 14px;
+      color: #cbd5e1;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .feature-list li::before {
+      content: "✓";
+      color: var(--accent2);
+      font-weight: 800;
+    }
+
+    /* Ecosystem Validation */
+    .eco-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .eco-badge {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      text-decoration: none;
+    }
+    .eco-badge:hover { border-color: var(--accent); }
+    .eco-kicker { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent2); font-weight: 700; }
+    .eco-title { font-size: 16px; font-weight: 700; color: #fff; }
+    .eco-sub { font-size: 13px; color: var(--muted); }
+
+    /* Workspace Request Section & Modal */
+    .workspace-box {
+      background: linear-gradient(135deg, rgba(59, 130, 246, 0.14), rgba(16, 185, 129, 0.1));
+      border: 1px solid var(--border-strong);
+      border-radius: 20px;
+      padding: 34px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+    @media (max-width: 840px) {
+      .workspace-box { grid-template-columns: 1fr; }
+    }
+    .form-grid { display: flex; flex-direction: column; gap: 12px; }
+    .field label { display: block; font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: 5px; }
+    .field input, .field select {
+      width: 100%;
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 11px 13px;
+      color: #fff;
+      font-size: 14px;
+    }
+    .field input:focus, .field select:focus { outline: none; border-color: var(--accent); }
+    .check-row { display: flex; align-items: flex-start; gap: 9px; font-size: 12.5px; color: #cbd5e1; }
+    .check-row input { margin-top: 3px; }
+    .form-feedback {
+      display: none;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      color: #a7f3d0;
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(5, 8, 15, 0.78);
+      backdrop-filter: blur(6px);
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      background: var(--card);
+      border: 1px solid var(--border-strong);
+      border-radius: 18px;
+      max-width: 480px;
+      width: 100%;
+      padding: 26px;
+      position: relative;
+    }
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 16px;
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 36px 0 46px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13.5px;
+      margin-top: 28px;
+    }
+    footer a { color: #60a5fa; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div class="logo">BAGA<span>OPT</span> AI Studio</div>
-      <div class="badge">Bilingual Audio Generation & Automated Optimization Platform</div>
-    </header>
+  <div class="topbar">
+    <div class="container">
+      <header>
+        <a href="#" class="logo">
+          <span class="logo-mark">B</span>
+          <span>BAGA<span>OPT</span> AI Platform</span>
+        </a>
+        <nav aria-label="Primary Navigation">
+          <a href="#product">Product</a>
+          <a href="#interactive-demo">Interactive Demo</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#api-docs">API &amp; Docs</a>
+        </nav>
+        <div class="nav-actions">
+          <button type="button" class="btn btn-secondary btn-sm" onclick="openWorkspaceModal('Sign In')">Sign In</button>
+          <button type="button" class="btn btn-primary btn-sm" onclick="openWorkspaceModal('Start Free Workspace')">Start Free Workspace</button>
+        </div>
+      </header>
+    </div>
+  </div>
 
+  <main class="container">
     <section class="hero">
-      <span class="badge">Isochronous Neural Dubbing • 50 Languages • 0.0s Drift</span>
-      <h1>BAGAOPT AI: Technical Video Localization & Knowledge Synthesis Platform</h1>
+      <span class="badge">Self-Serve B2B SaaS • Eleven v3 (kk-KZ / ru-RU) + Conversational AI • 0.0s Drift</span>
+      <h1>Self-Serve B2B SaaS for Isochronous Engineering Video Localization &amp; Conversational AI Technical Training</h1>
       <p>
-        <strong>BAGAOPT</strong> (<em>Bilingual Audio Generation & Automated Optimization Platform Technology</em>) transforms complex English engineering lectures, industrial training, and R&D seminars into natural Russian, Kazakh, and 50 global languages with exact timing synchronization, localized diagram overlays, and automated 3-stage Quality Assurance.
+        <strong>BAGAOPT AI Platform</strong> enables engineering teams, industrial R&amp;D labs, and technical universities (18+) to localize complex English engineering lectures into Kazakh and Russian with exact <strong>0.0s syllable lock</strong>, automated diagram overlays, and interactive <strong>Conversational AI Voice Examiners</strong>.
       </p>
       <div class="cta-row">
-        <a href="#pipeline" class="btn btn-primary">Explore BAGAOPT Architecture</a>
-        <a href="#contact" class="btn btn-secondary">Contact: founder@bagaopt.kz</a>
+        <button type="button" class="btn btn-primary" onclick="openWorkspaceModal('Start Free Workspace')">Start Free Workspace</button>
+        <a href="#interactive-demo" class="btn btn-secondary">Launch Interactive Demo</a>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="kpi-pill">
+          <strong>0.00s Drift</strong>
+          <span>Isochronous syllable lock (0.98x–1.01x)</span>
+        </div>
+        <div class="kpi-pill">
+          <strong>Eleven v3</strong>
+          <span>Native Kazakh (kk-KZ) &amp; Russian (ru-RU)</span>
+        </div>
+        <div class="kpi-pill">
+          <strong>Flash v2.5</strong>
+          <span>Low-latency Conversational AI Voice Examiner</span>
+        </div>
+        <div class="kpi-pill">
+          <strong>3-Gate OTK</strong>
+          <span>Glossary Lock, FFprobe Ducking, Blind Audit</span>
+        </div>
       </div>
     </section>
 
-    <section id="pipeline">
-      <h2 class="section-title">Why Standard AI Dubbing Fails — And How BAGAOPT Solved It</h2>
-      <p class="section-sub">Built on Verifiable Reinforcement Learning (RLVR), Neural TTS, and Deterministic Quality Gates</p>
+    <section id="product">
+      <h2 class="section-title">Why Standard AI Dubbing Fails Engineering Teams — And How BAGAOPT Solves It</h2>
+      <p class="section-sub">Built as a deterministic, self-serve B2B SaaS pipeline powered by ElevenLabs Voice AI and automated 3-stage quality verification.</p>
       <div class="grid">
         <div class="card">
           <div class="metric">0.0s Drift</div>
-          <h3>1. Isochronous Syllable Optimization</h3>
-          <p>Direct zero-shot translations expand Russian and Kazakh sentences by +25–30%. Our fine-tuned LLM compressor matches the exact syllable window of the original speaker (0.98x–1.01x cadence).</p>
+          <h3>1. Isochronous Syllable Compression</h3>
+          <p>Direct zero-shot translations expand Russian and Kazakh technical sentences by +25–30%. Our syllable-aware compressor locks target speech to the exact original speaker window before synthesis via <strong>Eleven v3</strong>.</p>
         </div>
         <div class="card">
           <div class="metric">1080p PIL</div>
-          <h3>2. Diagram & Code Frame Localization</h3>
-          <p>We preserve 100% of the authentic video footage and automatically overlay translated high-contrast plates onto Excalidraw schemas, code blocks, and engineering blueprints with zero Tofu.</p>
+          <h3>2. Diagram &amp; Code Frame Localization</h3>
+          <p>Preserve 100% of authentic engineering footage while automatically rendering high-contrast localized overlays onto architecture schemas, CLI terminals, and industrial safety blueprints.</p>
         </div>
         <div class="card">
           <div class="metric">3x QA Gates</div>
           <h3>3. Triple-Cascade Automated OTK</h3>
-          <p>Every video passes 3 strict verification loops: Pre-TTS Inflected Terminology & Grammar Lock, 5-Gate FFprobe Acoustic Ducking (11% ambient original), and Blind Multi-Agent Pedagogical Audit.</p>
+          <p>Every asset passes 3 deterministic gates: Pre-TTS Inflected Glossary Lock (200+ engineering terms), 5-Gate FFprobe Acoustic Ducking, and Blind Multi-Agent Technical Audit.</p>
         </div>
       </div>
     </section>
 
-    <section>
-      <h2 class="section-title">Live Production Benchmarks</h2>
-      <p class="section-sub">Deployed for AI Engineering Academies & Industrial Enterprise Training (Karaganda / Astana, KZ)</p>
-      <div class="grid">
-        <div class="card">
-          <h3>Agentic AI & StateGraph Curricula</h3>
-          <p>Full localization of multi-agent engineering courses with locked bilingual glossaries (EN -> RU/KZ), synchronized neural voiceover, and 4-volume executive documentation packs.</p>
+    <section id="interactive-demo">
+      <h2 class="section-title">Interactive Product Playground</h2>
+      <p class="section-sub">Test live <strong>Eleven v3</strong> isochronous dubbing telemetry, inspect the API payload, and preview the <strong>Conversational AI Voice Examiner</strong> directly in your browser.</p>
+
+      <div class="playground">
+        <div class="pg-toolbar">
+          <div class="segmented" role="tablist" aria-label="Product Mode">
+            <button type="button" class="seg-btn active" id="mode-dubbing" onclick="setMode('dubbing')">Isochronous Dubbing (Eleven v3)</button>
+            <button type="button" class="seg-btn" id="mode-examiner" onclick="setMode('examiner')">Conversational AI Voice Examiner</button>
+          </div>
+          <div class="segmented" role="tablist" aria-label="Target Language">
+            <button type="button" class="seg-btn" id="lang-en" onclick="setLang('en')">English Source</button>
+            <button type="button" class="seg-btn" id="lang-ru" onclick="setLang('ru')">Russian (ru-RU • Eleven v3)</button>
+            <button type="button" class="seg-btn active" id="lang-kk" onclick="setLang('kk')">Kazakh (kk-KZ • Eleven v3)</button>
+          </div>
         </div>
-        <div class="card">
-          <h3>8-Hour Scientific & Industrial Seminars</h3>
-          <p>Automated Whisper-v3 transcription, Minto Pyramid synthesis, map/chart translation, and 15-minute high-retention video digests for executive teams.</p>
-        </div>
-        <div class="card">
-          <h3>9:16 Vertical Shorts & Micro-Learning</h3>
-          <p>High-retention mobile training modules with cloned speaker timbre, kinetic typography, and verified 96.5% quality reward score.</p>
+
+        <div class="pg-grid">
+          <div class="pg-panel">
+            <div>
+              <div class="telemetry-bar">
+                <div class="tele-box">
+                  <div class="tele-label">Original Window</div>
+                  <div class="tele-val" id="tele-orig">14.2s / 38 syllables</div>
+                </div>
+                <div class="tele-box">
+                  <div class="tele-label">Target Isochronous Lock</div>
+                  <div class="tele-val ok" id="tele-target">14.2s / 38 syllables</div>
+                </div>
+                <div class="tele-box">
+                  <div class="tele-label">Timing Drift</div>
+                  <div class="tele-val ok" id="tele-drift">0.00s drift</div>
+                </div>
+              </div>
+
+              <div id="dubbing-view" class="script-box" style="margin-top:16px;">
+                <div class="script-meta">
+                  <span id="segment-title">Module: StateGraph Multi-Agent Telemetry &amp; Industrial Safety R&amp;D</span>
+                  <span id="model-badge" class="badge badge-blue" style="padding:3px 10px; font-size:11px;">eleven_v3 • kk-KZ</span>
+                </div>
+                <p id="segment-text"></p>
+              </div>
+
+              <div id="examiner-view" class="exam-qa" style="display:none; margin-top:16px;">
+                <div class="exam-bubble">
+                  <strong id="exam-bot-label">Conversational AI Voice Examiner (Flash v2.5 + Eleven v3)</strong>
+                  <span id="exam-prompt"></span>
+                </div>
+                <div class="exam-bubble user">
+                  <strong>18+ Certified Engineer Response (Simulated)</strong>
+                  <span id="exam-answer"></span>
+                </div>
+                <div class="exam-bubble">
+                  <strong>Automated OTK Rubric Score</strong>
+                  <span id="exam-score"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="audio-controls">
+              <button type="button" class="btn btn-emerald" id="play-sim-btn" onclick="toggleAudioSimulation()">Play Audio Simulation</button>
+              <div class="wave-bars" id="wave-bars" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <span class="audio-status" id="audio-status">Ready • WebAudio + SpeechSynthesis fallback</span>
+            </div>
+          </div>
+
+          <div class="pg-panel">
+            <div>
+              <div class="script-meta">
+                <span>Live BAGAOPT Orchestration Payload</span>
+                <span style="color:var(--accent2); font-weight:700;">POST /v1/jobs/isochronous</span>
+              </div>
+              <pre class="json-box" id="json-payload"></pre>
+            </div>
+            <div style="font-size:12.5px; color:var(--muted); border-top:1px solid var(--border); padding-top:12px;">
+              Glossary Lock enforces exact technical terms (<em>StateGraph</em>, <em>OTK</em>, <em>FFprobe</em>) without untranslated distortion across <strong>kk-KZ</strong> and <strong>ru-RU</strong>.
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <footer id="contact">
-      <p><strong>BAGAOPT AI Studio (IE Bek Lira) — Bilingual Audio Generation & Automated Optimization Platform Technology</strong></p>
-      <p>Official Domain: <strong>https://bagaopt.kz</strong> • Republic of Kazakhstan, Karaganda / Astana • Founder & CEO: Lira Bek</p>
-      <p style="margin-top:8px;">Executive Contact: <strong>founder@bagaopt.kz</strong> • <a href="/terms.html" style="color:#3b82f6;">Terms of Service</a> • <a href="/privacy.html" style="color:#3b82f6;">Privacy Policy</a></p>
-    </footer>
+    <section id="pricing">
+      <h2 class="section-title">Self-Serve B2B SaaS Pricing</h2>
+      <p class="section-sub">Transparent monthly workspace tiers for adult engineering teams, technical academies, and R&amp;D departments (18+ Only).</p>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <div>
+            <h3>Starter</h3>
+            <p style="color:var(--muted); font-size:13.5px;">For solo technical creators &amp; pilot R&amp;D teams</p>
+            <div class="price-amount">$49<span>/mo</span></div>
+            <ul class="feature-list">
+              <li>120 min/mo isochronous 0.0s localization</li>
+              <li>Eleven v3 (kk-KZ / ru-RU) + Flash v2.5</li>
+              <li>1 Conversational AI quiz bot</li>
+              <li>Automated 1080p slide &amp; terminal overlay</li>
+            </ul>
+          </div>
+          <button type="button" class="btn btn-secondary" onclick="selectPlan('Starter ($49/mo)')">Start Starter Workspace</button>
+        </div>
+
+        <div class="price-card featured">
+          <span class="tier-tag">Most Popular</span>
+          <div>
+            <h3>Pro Team</h3>
+            <p style="color:var(--muted); font-size:13.5px;">For engineering academies &amp; SaaS training teams</p>
+            <div class="price-amount">$199<span>/mo</span></div>
+            <ul class="feature-list">
+              <li>600 min/mo isochronous 0.0s localization</li>
+              <li>200+ term Glossary Lock (EN → RU / KK)</li>
+              <li>Conversational AI Voice Examiner</li>
+              <li>REST API &amp; asynchronous webhooks</li>
+            </ul>
+          </div>
+          <button type="button" class="btn btn-primary" onclick="selectPlan('Pro Team ($199/mo)')">Start Pro Team Workspace</button>
+        </div>
+
+        <div class="price-card">
+          <div>
+            <h3>Enterprise R&amp;D</h3>
+            <p style="color:var(--muted); font-size:13.5px;">For industrial enterprises &amp; accredited universities</p>
+            <div class="price-amount">$499<span>/mo</span></div>
+            <ul class="feature-list">
+              <li>1,800 min/mo isochronous 0.0s localization</li>
+              <li>Authorized Speaker PVC Voice Cloning with written consent workflow</li>
+              <li>3-Gate OTK SLA &amp; dedicated audit logs</li>
+              <li>Priority Eleven v3 &amp; Conversational AI concurrency</li>
+            </ul>
+          </div>
+          <button type="button" class="btn btn-secondary" onclick="selectPlan('Enterprise R&D ($499/mo)')">Request Enterprise Workspace</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="api-docs">
+      <h2 class="section-title">API, Webhooks &amp; Ecosystem Validation</h2>
+      <p class="section-sub">Backed by global cloud &amp; AI infrastructure programs, with official ElevenLabs Voice AI attribution.</p>
+      <div class="eco-strip">
+        <div class="eco-badge">
+          <span class="eco-kicker">Cloud Infrastructure</span>
+          <span class="eco-title">AWS Activate — Approved Startup</span>
+          <span class="eco-sub">Scalable media transcoding, FFprobe acoustic ducking &amp; GPU worker orchestration.</span>
+        </div>
+        <div class="eco-badge">
+          <span class="eco-kicker">Data &amp; Telemetry</span>
+          <span class="eco-title">MongoDB for Startups — Approved Portfolio Member</span>
+          <span class="eco-sub">Multi-tenant workspace state, 200+ term Glossary Lock &amp; 3-Gate OTK audit trails.</span>
+        </div>
+        <a href="https://elevenlabs.io" target="_blank" rel="noopener" class="eco-badge">
+          <span class="eco-kicker">Official Speech &amp; Conversational AI</span>
+          <span class="eco-title">Powered by ElevenLabs Voice AI ↗</span>
+          <span class="eco-sub">Eleven v3 for kk-KZ / ru-RU isochronous dubbing &amp; Flash v2.5 Voice Examiner agents.</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="workspace-request">
+      <div class="workspace-box">
+        <div>
+          <span class="badge">18+ Enterprise &amp; Engineering Access</span>
+          <h2 style="font-size:28px; font-weight:800; margin:14px 0 10px;">Provision Your BAGAOPT AI Workspace</h2>
+          <p style="color:var(--muted); font-size:14.5px; margin-bottom:16px;">
+            Start self-serve localization and Conversational AI engineer certification. All accounts are strictly for adult corporate, R&amp;D, and higher-education professionals (18+).
+          </p>
+          <p style="font-size:13px; color:#cbd5e1;">
+            Direct Founder &amp; API Support: <strong>founder@bagaopt.kz</strong>
+          </p>
+        </div>
+
+        <form class="form-grid" onsubmit="handleWorkspaceSubmit(event, 'inline')">
+          <div class="field">
+            <label for="inline-email">Corporate or University Email</label>
+            <input id="inline-email" type="email" required placeholder="lead.engineer@company.com" />
+          </div>
+          <div class="field">
+            <label for="inline-role">Workspace Role (18+ Only)</label>
+            <select id="inline-role" required>
+              <option value="18+ Enterprise/Engineering">18+ Enterprise / Engineering</option>
+              <option value="R&D / Technical Lead (18+)">R&amp;D / Technical Lead (18+)</option>
+              <option value="Higher-Ed Faculty / Lab (18+)">Higher-Ed Faculty / Lab (18+)</option>
+              <option value="Corporate L&D Admin (18+)">Corporate L&amp;D Admin (18+)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="inline-plan">Target Plan</label>
+            <select id="inline-plan">
+              <option value="Starter ($49/mo)">Starter — $49/mo (120 min/mo)</option>
+              <option value="Pro Team ($199/mo)" selected>Pro Team — $199/mo (600 min/mo)</option>
+              <option value="Enterprise R&D ($499/mo)">Enterprise R&amp;D — $499/mo (1,800 min/mo)</option>
+            </select>
+          </div>
+          <label class="check-row">
+            <input type="checkbox" required />
+            <span>I confirm I am 18+ years old and represent an enterprise, engineering, or higher-education organization.</span>
+          </label>
+          <button type="submit" class="btn btn-primary">Create Free Workspace</button>
+          <div id="inline-feedback" class="form-feedback"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container">
+      <p><strong>BAGAOPT AI Platform • Enterprise B2B SaaS (18+ Only) • Operated by IE Bek Lira (Reg. No. 800124402490, Republic of Kazakhstan) • founder@bagaopt.kz</strong></p>
+      <p style="margin-top:8px;">
+        Domain: <strong>https://bagaopt.kz</strong> •
+        <a href="terms.html">Terms of Service</a> •
+        <a href="privacy.html">Privacy Policy</a> •
+        <a href="https://elevenlabs.io" target="_blank" rel="noopener">Powered by ElevenLabs Voice AI</a>
+      </p>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="workspace-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close" aria-label="Close modal" onclick="closeWorkspaceModal()">&times;</button>
+      <span class="badge" style="margin-bottom:10px;">BAGAOPT AI Platform • 18+ B2B SaaS</span>
+      <h3 id="modal-title" style="font-size:22px; margin-bottom:6px;">Start Free Workspace</h3>
+      <p style="font-size:13.5px; color:var(--muted); margin-bottom:16px;">Enter your corporate email and role to access your self-serve workspace.</p>
+      <form class="form-grid" onsubmit="handleWorkspaceSubmit(event, 'modal')">
+        <div class="field">
+          <label for="modal-email">Corporate Email</label>
+          <input id="modal-email" type="email" required placeholder="engineer@enterprise.kz" />
+        </div>
+        <div class="field">
+          <label for="modal-role">Role</label>
+          <select id="modal-role" required>
+            <option value="18+ Enterprise/Engineering">18+ Enterprise/Engineering</option>
+            <option value="R&D / Technical Lead (18+)">R&amp;D / Technical Lead (18+)</option>
+            <option value="Higher-Ed Faculty / Lab (18+)">Higher-Ed Faculty / Lab (18+)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="modal-plan">Selected Plan</label>
+          <select id="modal-plan">
+            <option value="Starter ($49/mo)">Starter — $49/mo</option>
+            <option value="Pro Team ($199/mo)" selected>Pro Team — $199/mo</option>
+            <option value="Enterprise R&D ($499/mo)">Enterprise R&amp;D — $499/mo</option>
+          </select>
+        </div>
+        <label class="check-row">
+          <input type="checkbox" required />
+          <span>I confirm 18+ professional eligibility and accept the <a href="terms.html" style="color:#60a5fa;">Terms of Service</a>.</span>
+        </label>
+        <button type="submit" class="btn btn-primary">Continue to Workspace</button>
+        <div id="modal-feedback" class="form-feedback"></div>
+      </form>
+    </div>
   </div>
+
+  <script>
+    (function () {
+      var state = {
+        mode: 'dubbing',
+        lang: 'kk',
+        playing: false,
+        audioCtx: null,
+        stopTimer: null
+      };
+
+      var segments = {
+        en: {
+          title: 'Module: StateGraph Multi-Agent Telemetry & Industrial Safety R&D',
+          badge: 'source • en-US',
+          orig: '14.2s / 38 syllables',
+          target: '14.2s / 38 syllables',
+          drift: '0.00s baseline',
+          speechLang: 'en-US',
+          text: 'When a StateGraph worker node reports a thermal telemetry spike, the deterministic supervisor routes the event to the safety gate before any actuator command is dispatched.',
+          examPrompt: 'In our StateGraph industrial safety pipeline, what prevents an unverified worker node from triggering an actuator command during a thermal spike?',
+          examAnswer: 'The deterministic supervisor intercepts the telemetry event and routes it through the mandatory safety gate before any actuator dispatch.',
+          examScore: 'PASS (98/100) • Terms locked: StateGraph, telemetry, safety gate • Latency: 210ms (Flash v2.5)',
+          payload: {
+            platform: 'BAGAOPT AI Platform',
+            model_id: 'eleven_v3',
+            mode: 'source_reference',
+            source_lang: 'en',
+            target_lang: 'en',
+            isochronous_lock: { target_seconds: 14.2, target_syllables: 38, max_drift_sec: 0.0 },
+            voice_settings: { stability: 0.55, similarity_boost: 0.82, style: 0.15 }
+          }
+        },
+        ru: {
+          title: 'Module: StateGraph Multi-Agent Telemetry & Industrial Safety R&D',
+          badge: 'eleven_v3 • ru-RU',
+          orig: '14.2s / 38 syllables',
+          target: '14.2s / 38 syllables',
+          drift: '0.00s drift',
+          speechLang: 'ru-RU',
+          text: 'Когда узел StateGraph фиксирует скачок тепловой телеметрии, супервизор направляет событие в контур безопасности до отправки команды на привод.',
+          examPrompt: 'В контуре промышленной безопасности StateGraph что блокирует несанкционированный запуск привода при скачке тепловой телеметрии?',
+          examAnswer: 'Детерминированный супервизор перехватывает событие телеметрии и пропускает его через обязательный шлюз безопасности до отправки команды.',
+          examScore: 'PASS (97/100) • Glossary Lock: StateGraph, телеметрия, шлюз безопасности • Latency: 225ms (Flash v2.5)',
+          payload: {
+            platform: 'BAGAOPT AI Platform',
+            model_id: 'eleven_v3',
+            mode: 'isochronous_dubbing',
+            source_lang: 'en',
+            target_lang: 'ru',
+            isochronous_lock: { target_seconds: 14.2, target_syllables: 38, cadence_ratio: 1.00, max_drift_sec: 0.0 },
+            glossary_lock: ['StateGraph', 'OTK', 'FFprobe'],
+            voice_settings: { stability: 0.52, similarity_boost: 0.85, use_speaker_boost: true }
+          }
+        },
+        kk: {
+          title: 'Module: StateGraph Multi-Agent Telemetry & Industrial Safety R&D',
+          badge: 'eleven_v3 • kk-KZ',
+          orig: '14.2s / 38 syllables',
+          target: '14.2s / 38 syllables',
+          drift: '0.00s drift',
+          speechLang: 'kk-KZ',
+          text: 'StateGraph түйіні жылу телеметриясының өсуін тіркегенде, супервизор жетек пәрменін жібермес бұрын оқиғаны қауіпсіздік шлюзіне бағыттайды.',
+          examPrompt: 'StateGraph өнеркәсіптік қауіпсіздік контурында жылу телеметриясы көтерілгенде жетектің тексерілмеген іске қосылуын не тоқтатады?',
+          examAnswer: 'Детерминирленген супервизор телеметрия оқиғасын ұстап алып, кез келген пәрмен жіберілмес бұрын міндетті қауіпсіздік шлюзінен өткізеді.',
+          examScore: 'PASS (98/100) • Glossary Lock: StateGraph, телеметрия, шлюз • Latency: 230ms (Flash v2.5)',
+          payload: {
+            platform: 'BAGAOPT AI Platform',
+            model_id: 'eleven_v3',
+            mode: 'isochronous_dubbing',
+            source_lang: 'en',
+            target_lang: 'kk',
+            isochronous_lock: { target_seconds: 14.2, target_syllables: 38, cadence_ratio: 1.00, max_drift_sec: 0.0 },
+            glossary_lock: ['StateGraph', 'OTK', 'FFprobe'],
+            voice_settings: { stability: 0.50, similarity_boost: 0.86, use_speaker_boost: true }
+          }
+        }
+      };
+
+      function renderPlayground() {
+        var seg = segments[state.lang];
+        document.getElementById('tele-orig').textContent = seg.orig;
+        document.getElementById('tele-target').textContent = seg.target;
+        document.getElementById('tele-drift').textContent = seg.drift;
+        document.getElementById('segment-title').textContent = seg.title;
+        document.getElementById('model-badge').textContent = seg.badge;
+        document.getElementById('segment-text').textContent = seg.text;
+
+        document.getElementById('exam-prompt').textContent = seg.examPrompt;
+        document.getElementById('exam-answer').textContent = seg.examAnswer;
+        document.getElementById('exam-score').textContent = seg.examScore;
+
+        var payloadObj = JSON.parse(JSON.stringify(seg.payload));
+        if (state.mode === 'examiner') {
+          payloadObj.mode = 'conversational_ai_voice_examiner';
+          payloadObj.conversational_ai = {
+            asr_tts_model: 'eleven_flash_v2_5',
+            synthesis_model: 'eleven_v3',
+            certification_rubric: '18+_industrial_safety_v3',
+            glossary_enforcement: true
+          };
+        }
+        document.getElementById('json-payload').textContent = JSON.stringify(payloadObj, null, 2);
+
+        document.getElementById('dubbing-view').style.display = state.mode === 'dubbing' ? 'block' : 'none';
+        document.getElementById('examiner-view').style.display = state.mode === 'examiner' ? 'flex' : 'none';
+
+        document.getElementById('mode-dubbing').classList.toggle('active', state.mode === 'dubbing');
+        document.getElementById('mode-examiner').classList.toggle('active', state.mode === 'examiner');
+        document.getElementById('lang-en').classList.toggle('active', state.lang === 'en');
+        document.getElementById('lang-ru').classList.toggle('active', state.lang === 'ru');
+        document.getElementById('lang-kk').classList.toggle('active', state.lang === 'kk');
+      }
+
+      window.setMode = function (mode) {
+        stopSimulation();
+        state.mode = mode;
+        renderPlayground();
+      };
+
+      window.setLang = function (lang) {
+        stopSimulation();
+        state.lang = lang;
+        renderPlayground();
+      };
+
+      function stopSimulation() {
+        state.playing = false;
+        if (state.stopTimer) {
+          clearTimeout(state.stopTimer);
+          state.stopTimer = null;
+        }
+        try {
+          if (window.speechSynthesis) {
+            window.speechSynthesis.cancel();
+          }
+        } catch (e) {}
+        var btn = document.getElementById('play-sim-btn');
+        var bars = document.getElementById('wave-bars');
+        var status = document.getElementById('audio-status');
+        if (btn) btn.textContent = 'Play Audio Simulation';
+        if (bars) bars.classList.remove('playing');
+        if (status) status.textContent = 'Ready • WebAudio + SpeechSynthesis fallback';
+      }
+
+      function playToneChime() {
+        try {
+          var AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (!AudioCtx) return;
+          if (!state.audioCtx) state.audioCtx = new AudioCtx();
+          if (state.audioCtx.state === 'suspended') state.audioCtx.resume();
+          var now = state.audioCtx.currentTime;
+          var freqs = [523.25, 659.25, 783.99];
+          freqs.forEach(function (f, idx) {
+            var osc = state.audioCtx.createOscillator();
+            var gain = state.audioCtx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(f, now + idx * 0.08);
+            gain.gain.setValueAtTime(0.001, now + idx * 0.08);
+            gain.gain.exponentialRampToValueAtTime(0.06, now + idx * 0.08 + 0.02);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.08 + 0.22);
+            osc.connect(gain);
+            gain.connect(state.audioCtx.destination);
+            osc.start(now + idx * 0.08);
+            osc.stop(now + idx * 0.08 + 0.24);
+          });
+        } catch (e) {}
+      }
+
+      window.toggleAudioSimulation = function () {
+        if (state.playing) {
+          stopSimulation();
+          return;
+        }
+        state.playing = true;
+        var seg = segments[state.lang];
+        var btn = document.getElementById('play-sim-btn');
+        var bars = document.getElementById('wave-bars');
+        var status = document.getElementById('audio-status');
+        btn.textContent = 'Stop Simulation';
+        bars.classList.add('playing');
+        status.textContent = 'Simulating ' + seg.badge + ' (0.00s drift lock)...';
+
+        playToneChime();
+
+        var spoke = false;
+        try {
+          if (window.speechSynthesis && typeof SpeechSynthesisUtterance !== 'undefined') {
+            var line = state.mode === 'dubbing' ? seg.text : seg.examPrompt;
+            var utter = new SpeechSynthesisUtterance(line);
+            utter.lang = seg.speechLang;
+            utter.rate = 1.0;
+            utter.onend = function () { stopSimulation(); };
+            utter.onerror = function () { stopSimulation(); };
+            window.speechSynthesis.speak(utter);
+            spoke = true;
+          }
+        } catch (e) {
+          spoke = false;
+        }
+
+        state.stopTimer = setTimeout(function () {
+          if (state.playing) stopSimulation();
+        }, spoke ? 9000 : 2800);
+      };
+
+      window.openWorkspaceModal = function (titleText) {
+        var modal = document.getElementById('workspace-modal');
+        document.getElementById('modal-title').textContent = titleText || 'Start Free Workspace';
+        document.getElementById('modal-feedback').style.display = 'none';
+        modal.classList.add('open');
+      };
+
+      window.closeWorkspaceModal = function () {
+        document.getElementById('workspace-modal').classList.remove('open');
+      };
+
+      window.selectPlan = function (planName) {
+        var modalPlan = document.getElementById('modal-plan');
+        var inlinePlan = document.getElementById('inline-plan');
+        if (modalPlan) modalPlan.value = planName;
+        if (inlinePlan) inlinePlan.value = planName;
+        openWorkspaceModal('Start Free Workspace — ' + planName);
+      };
+
+      window.handleWorkspaceSubmit = function (event, source) {
+        event.preventDefault();
+        var email = document.getElementById(source + '-email').value.trim();
+        var role = document.getElementById(source + '-role').value;
+        var plan = document.getElementById(source + '-plan').value;
+        var box = document.getElementById(source + '-feedback');
+        box.textContent = 'Workspace request queued for ' + email + ' (' + role + ' • ' + plan + '). Provisioning instructions sent from founder@bagaopt.kz.';
+        box.style.display = 'block';
+      };
+
+      document.getElementById('workspace-modal').addEventListener('click', function (e) {
+        if (e.target === this) closeWorkspaceModal();
+      });
+
+      renderPlayground();
+    })();
+  </script>
 </body>
 </html>

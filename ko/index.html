@@ -37,7 +37,7 @@
     a { color: inherit; }
     .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
     .topbar {
-      position: sticky; top: 0; z-index: 50;
+      position: sticky; top: 0; z-index: 100;
       background: rgba(11, 15, 25, 0.9);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
@@ -85,7 +85,7 @@
     .kpi-pill strong { display: block; font-size: 20px; color: #fff; }
     .kpi-pill span { font-size: 12.5px; color: var(--muted); }
     section { padding: 48px 0; }
-    .section-title { font-size: 27px; font-weight: 800; text-align: center; margin-bottom: 10px; }
+    .section-title { font-size: 27px; font-weight: 800; text-align: center; margin-bottom: 10px; word-break: keep-all; }
     .section-sub { text-align: center; color: var(--muted); max-width: 750px; margin: 0 auto 30px; font-size: 15px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; }
@@ -198,8 +198,8 @@
             <div class="metric">🇰🇿 카자흐어 버전 (kk-KZ · 57초)</div>
             <h3>Ep.01 한강 《채식주의자》·《소년이 온다》</h3>
             <p style="margin-bottom:12px;">네이티브 카자흐어 내레이션 · 고유 자모 9종(ә, ғ, қ, ң, ө, ұ, ү, һ, і) 검증 · 라틴어 혼입 0%.</p>
-            <div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;border:1px solid var(--border);margin-bottom:12px;background:#070b14;">
-              <iframe src="https://www.youtube.com/embed/UwOGhVcvACU" title="Han Kang K-Literature Pilot Trailer Kazakh kk-KZ" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen" style="width:100%;height:100%;border:0;"></iframe>
+            <div style="position:relative;z-index:1;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;border:1px solid var(--border);margin-bottom:12px;background:#070b14;">
+              <iframe src="https://www.youtube.com/embed/UwOGhVcvACU" title="Han Kang K-Literature Pilot Trailer Kazakh kk-KZ" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen" style="width:100%;height:100%;border:0;"></iframe>
             </div>
             <a href="https://youtu.be/UwOGhVcvACU" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="width:100%;text-align:center;">YouTube에서 카자흐어 데모 보기 ↗</a>
           </div>
@@ -208,8 +208,8 @@
             <div class="metric">🇷🇺 러시아어 버전 (ru-RU · 58초)</div>
             <h3>Ep.01 한강 《채식주의자》·《소년이 온다》</h3>
             <p style="margin-bottom:12px;">네이티브 러시아어 문학 내레이션 · 한글 원문 대조 자막 · Whisper ASR 98.8% 검증 완료.</p>
-            <div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;border:1px solid var(--border);margin-bottom:12px;background:#070b14;">
-              <iframe src="https://www.youtube.com/embed/qAYoKJsTTlw" title="Han Kang K-Literature Pilot Trailer Russian ru-RU" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen" style="width:100%;height:100%;border:0;"></iframe>
+            <div style="position:relative;z-index:1;width:100%;aspect-ratio:16/9;border-radius:10px;overflow:hidden;border:1px solid var(--border);margin-bottom:12px;background:#070b14;">
+              <iframe src="https://www.youtube.com/embed/qAYoKJsTTlw" title="Han Kang K-Literature Pilot Trailer Russian ru-RU" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="allowfullscreen" style="width:100%;height:100%;border:0;"></iframe>
             </div>
             <a href="https://youtu.be/qAYoKJsTTlw" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="width:100%;text-align:center;">YouTube에서 러시아어 데모 보기 ↗</a>
           </div>

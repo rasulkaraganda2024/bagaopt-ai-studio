@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BAGAOPT AI Platform (bagaopt.kz) | 한국어-카자흐어/러시아어 직접 로컬라이제이션 B2B SaaS</title>
+  <meta name="description" content="BAGAOPT AI Platform: 한국어 엔지니어링 영상·교육·문학 콘텐츠를 영어 중계(Pivot) 없이 카자흐어(kk-KZ)와 러시아어(ru-RU)로 0.0초 싱크로 직접 번역·더빙하는 B2B SaaS 플랫폼. 카자흐스탄 기업 IE Bek Lira 운영." />
+  <link rel="alternate" hreflang="en" href="https://bagaopt.kz/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://bagaopt.kz/zh/" />
+  <link rel="alternate" hreflang="ja" href="https://bagaopt.kz/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://bagaopt.kz/ko/" />
+  <link rel="alternate" hreflang="x-default" href="https://bagaopt.kz/" />
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --bg-elevated: #0f1626;
+      --card: #131b2e;
+      --card-hover: #18223a;
+      --border: #23304d;
+      --border-strong: #33466f;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --accent2: #10b981;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --code-bg: #070b14;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at 18% 0%, rgba(59, 130, 246, 0.12), transparent 38%),
+                  radial-gradient(circle at 82% 8%, rgba(16, 185, 129, 0.08), transparent 34%),
+                  var(--bg);
+      color: var(--text);
+      font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, -apple-system, sans-serif;
+      line-height: 1.72;
+    }
+    a { color: inherit; }
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+    .topbar {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(11, 15, 25, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    header { padding: 16px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .logo { font-size: 20px; font-weight: 800; color: #fff; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; }
+    .logo-mark {
+      width: 30px; height: 30px; border-radius: 8px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      display: inline-flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; color: #fff;
+    }
+    .logo span { color: var(--accent); }
+    nav { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; }
+    nav a:hover { color: #fff; }
+    .lang-switcher {
+      display: inline-flex; align-items: center; gap: 4px;
+      background: var(--code-bg); border: 1px solid var(--border); border-radius: 8px; padding: 4px;
+    }
+    .lang-switcher a { color: var(--muted); text-decoration: none; font-size: 12px; font-weight: 700; padding: 4px 8px; border-radius: 6px; }
+    .lang-switcher a:hover { color: #fff; background: var(--card-hover); }
+    .lang-switcher a.active { background: var(--accent); color: #fff; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(16, 185, 129, 0.12); color: var(--accent2);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 600;
+    }
+    .hero { padding: 64px 0 42px; text-align: center; }
+    .hero h1 { font-size: clamp(28px, 4.4vw, 41px); line-height: 1.24; max-width: 910px; margin: 18px auto; font-weight: 800; }
+    .hero p { font-size: 17px; color: var(--muted); max-width: 790px; margin: 0 auto 28px; }
+    .cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 14px; border: 1px solid transparent;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary { background: var(--card); color: var(--text); border-color: var(--border); }
+    .btn-secondary:hover { background: var(--card-hover); border-color: var(--border-strong); }
+    .kpi-strip {
+      margin: 38px auto 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; max-width: 920px;
+    }
+    .kpi-pill { background: rgba(19, 27, 46, 0.78); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; text-align: left; }
+    .kpi-pill strong { display: block; font-size: 20px; color: #fff; }
+    .kpi-pill span { font-size: 12.5px; color: var(--muted); }
+    section { padding: 48px 0; }
+    .section-title { font-size: 27px; font-weight: 800; text-align: center; margin-bottom: 10px; }
+    .section-sub { text-align: center; color: var(--muted); max-width: 750px; margin: 0 auto 30px; font-size: 15px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; }
+    .card h3 { font-size: 18px; margin-bottom: 8px; color: #fff; }
+    .card p { color: var(--muted); font-size: 14px; }
+    .metric { font-size: 25px; font-weight: 800; color: var(--accent2); margin-bottom: 6px; }
+    .playground { background: var(--bg-elevated); border: 1px solid var(--border-strong); border-radius: 18px; padding: 26px; }
+    pre.json-box {
+      background: var(--code-bg); border: 1px solid var(--border); border-radius: 12px; padding: 16px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; color: #93c5fd; overflow-x: auto; white-space: pre;
+    }
+    footer {
+      border-top: 1px solid var(--border); padding: 34px 0 42px; text-align: center;
+      color: var(--muted); font-size: 13.5px; margin-top: 24px;
+    }
+    footer a { color: #60a5fa; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <header>
+        <a href="/ko/" class="logo">
+          <span class="logo-mark">B</span>
+          <span>BAGA<span>OPT</span> AI Platform</span>
+        </a>
+        <nav aria-label="주 메뉴">
+          <a href="#direct-ko">직접 번역 원칙</a>
+          <a href="#stack">기술 스택</a>
+          <a href="/bridge/">Asia Bridge (EN)</a>
+          <a href="/showcase/">도입 사례</a>
+          <a href="/edtech-impact/">교육 임팩트</a>
+        </nav>
+        <div class="lang-switcher" aria-label="언어 선택">
+          <a href="/" lang="en">EN</a>
+          <a href="/zh/" lang="zh-Hans">中文</a>
+          <a href="/ja/" lang="ja">日本語</a>
+          <a href="/ko/" class="active" lang="ko">한국어</a>
+        </div>
+      </header>
+    </div>
+  </div>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge">한국 ↔ 카자흐스탄·중앙아시아 직접 번역 및 AI 더빙 브리지 (18+ B2B SaaS)</span>
+      <h1>영어 중계 번역 없는 한국어 → 카자흐어·러시아어<br />0.00초 등시(Isochronous) 로컬라이제이션 플랫폼</h1>
+      <p>
+        <strong>BAGAOPT AI Platform</strong>(카자흐스탄 등록 사업자 <strong>IE Bek Lira</strong> 운영)은 한국의 기술 교육 영상, 기업 매뉴얼, 웹툰·출판 콘텐츠를 영어를 거치는 간접 번역(Pivot) 없이 <strong>한국어 원문에서 직접</strong> 카자흐어(kk-KZ)와 러시아어(ru-RU)로 변환합니다. 음절 단위 동기화와 3단계 자동 품질 검증(OTK)을 통해 원작의 맥락과 발화 타이밍을 완벽히 보존합니다.
+      </p>
+      <div class="cta-row">
+        <a href="/#workspace-request" class="btn btn-primary">기업 워크스페이스 신청</a>
+        <a href="/#interactive-demo" class="btn btn-secondary">영문 메인 데모 체험하기</a>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="kpi-pill">
+          <strong>Zero Pivot</strong>
+          <span>한국어 → 카자흐어/러시아어 직접 번역 파이프라인</span>
+        </div>
+        <div class="kpi-pill">
+          <strong>0.00s 드리프트</strong>
+          <span>화자 발화 구간에 맞춘 음절 길이 압축·정렬</span>
+        </div>
+        <div class="kpi-pill">
+          <strong>Eleven v3</strong>
+          <span>자연스러운 카자흐어(kk-KZ)·러시아어(ru-RU) 음성 합성</span>
+        </div>
+        <div class="kpi-pill">
+          <strong>3-Gate OTK</strong>
+          <span>200+ 전문 용어 고정 및 FFprobe 음향 검증</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="direct-ko">
+      <h2 class="section-title">중앙아시아 시장 진출을 위한 BAGAOPT의 3가지 핵심 역량</h2>
+      <p class="section-sub">카자흐스탄을 비롯한 중앙아시아에서는 한국어 기술 교육, IT, 출판 콘텐츠 수요가 빠르게 증가하고 있습니다. BAGAOPT는 출판사·대학·기업과 함께 고품질 현지화를 실현합니다.</p>
+      <div class="grid">
+        <div class="card">
+          <div class="metric">직접 번역 (Direct)</div>
+          <h3>1. 간접 번역 배제 및 뉘앙스 보존</h3>
+          <p>한국어를 영어로 옮긴 뒤 다시 번역하는 방식에서 발생하는 의미 왜곡을 차단하고, 원문 문서·영상에서 직접 카자흐어(kk-KZ) 및 러시아어(ru-RU)로 구조화합니다.</p>
+        </div>
+        <div class="card">
+          <div class="metric">영상·도표 동기화</div>
+          <h3>2. B2B 기술 영상 및 1080p 화면 현지화</h3>
+          <p>한국 기업이 보유한 산업·IT 교육 영상의 도표, 코드 터미널, 자막을 현지 언어로 깔끔하게 오버레이하고 음성 더빙 타이밍을 0.0초 오차로 맞춥니다.</p>
+        </div>
+        <div class="card">
+          <div class="metric">출판·인문 협력</div>
+          <h3>3. 전문 편집자 검수 기반 출판 파이프라인</h3>
+          <p>문학·인문사회 도서 및 웹툰 현지화 프로젝트에서는 용어집 관리와 AI 보조 초벌 정리 후 반드시 현지 전문 번역가·편집자의 교정 과정을 거칩니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack">
+      <div class="playground">
+        <h2 class="section-title" style="margin-bottom:12px;">글로벌 검증 인프라 및 통합 아키텍처</h2>
+        <p class="section-sub" style="margin-bottom:20px;">AWS Activate, ElevenLabs Startup Grant(33M 크레딧), MongoDB for Startups, Mixpanel, Algolia, Sentry 프로그램으로 검증된 단일 플랫폼입니다.</p>
+        <pre class="json-box">{
+  "platform": "BAGAOPT AI Platform (https://bagaopt.kz/ko/)",
+  "operator": "IE Bek Lira (카자흐스탄 사업자 등록번호: 800124402490)",
+  "translation_rule": "Direct Korean Source -> kk-KZ / ru-RU (No English Pivot)",
+  "quality_gates": ["200+ Term Glossary Lock", "FFprobe 5-Gate Acoustic Check", "3-Gate Blind OTK"],
+  "pricing_tiers_usd": { "Starter": 49, "Pro_Team": 199, "Enterprise_RnD": 499 },
+  "contact": "founder@bagaopt.kz"
+}</pre>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2 class="section-title">투명한 B2B SaaS 요금제 (글로벌 본사 동일 정책)</h2>
+      <p class="section-sub">영문 메인 사이트와 완전히 동일한 월간 엔터프라이즈 요금제입니다 (만 18세 이상 기업·대학·연구기관 전용).</p>
+      <div class="grid">
+        <div class="card">
+          <div class="metric">$49 / 월</div>
+          <h3>Starter</h3>
+          <p>월 120분 0.0초 등시 로컬라이제이션(kk-KZ / ru-RU), Eleven v3 + Flash v2.5, 대화형 AI 퀴즈 봇 1개 제공.</p>
+        </div>
+        <div class="card" style="border-color:var(--accent);">
+          <div class="metric">$199 / 월</div>
+          <h3>Pro Team</h3>
+          <p>월 600분 0.0초 등시 로컬라이제이션, 200+ 전문 용어 고정(Glossary Lock), AI 음성 평가 및 REST API/웹훅 지원.</p>
+        </div>
+        <div class="card">
+          <div class="metric">$499 / 월</div>
+          <h3>Enterprise R&amp;D</h3>
+          <p>월 1,800분 대용량 처리, 서면 동의 기반 공식 화자 음성 복제(PVC), 3-Gate OTK SLA 및 감사 로그 제공.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>BAGAOPT AI Platform • 기업용 B2B SaaS (만 18세 이상) • 운영: IE Bek Lira (카자흐스탄 등록번호 800124402490) • founder@bagaopt.kz</strong></p>
+      <p style="margin-top:8px;">
+        <a href="/">English (메인)</a> •
+        <a href="/bridge/">Asia Bridge</a> •
+        <a href="/zh/">中文</a> •
+        <a href="/ja/">日本語</a> •
+        <a href="/terms.html">이용약관</a> •
+        <a href="/privacy.html">개인정보처리방침</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

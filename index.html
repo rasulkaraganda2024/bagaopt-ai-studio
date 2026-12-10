@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BAGAOPT AI Platform (bagaopt.kz) | Self-Serve B2B SaaS for Isochronous Engineering Video Localization &amp; Conversational AI</title>
   <meta name="description" content="BAGAOPT AI Platform — Self-Serve B2B SaaS for Isochronous Engineering Video Localization (0.0s drift, Eleven v3 kk-KZ / ru-RU) and Conversational AI Technical Training. Operated by IE Bek Lira (18+ Enterprise Only)." />
+  <link rel="alternate" hreflang="en" href="https://bagaopt.kz/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://bagaopt.kz/zh/" />
+  <link rel="alternate" hreflang="ja" href="https://bagaopt.kz/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://bagaopt.kz/ko/" />
+  <link rel="alternate" hreflang="x-default" href="https://bagaopt.kz/" />
   <style>
     :root {
       --bg: #0b0f19;
@@ -94,7 +99,28 @@
       display: flex;
       align-items: center;
       gap: 10px;
+      flex-wrap: wrap;
     }
+    .lang-switcher {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 4px;
+    }
+    .lang-switcher a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 6px;
+      transition: all 0.15s;
+    }
+    .lang-switcher a:hover { color: #fff; background: var(--card-hover); }
+    .lang-switcher a.active { background: var(--accent); color: #fff; }
 
     /* Buttons & Badges */
     .badge {
@@ -510,8 +536,15 @@
           <a href="/open-source/">Open Source</a>
           <a href="/edtech-impact/">EdTech Impact</a>
           <a href="/python-workshop/">Workshop</a>
+          <a href="/bridge/">Asia Bridge</a>
         </nav>
         <div class="nav-actions">
+          <div class="lang-switcher" aria-label="Language Switcher">
+            <a href="/" class="active" lang="en">EN</a>
+            <a href="/zh/" lang="zh-Hans">中文</a>
+            <a href="/ja/" lang="ja">日本語</a>
+            <a href="/ko/" lang="ko">한국어</a>
+          </div>
           <button type="button" class="btn btn-secondary btn-sm" onclick="openWorkspaceModal('Sign In')">Sign In</button>
           <button type="button" class="btn btn-primary btn-sm" onclick="openWorkspaceModal('Start Free Workspace')">Start Free Workspace</button>
         </div>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BAGAOPT AI Platform (bagaopt.kz) | 0.0秒ずれゼロの映像・技術資料ローカライズ B2B SaaS</title>
+  <meta name="description" content="BAGAOPT AI Platform：日本語の技術動画・マニュアル・教育コンテンツを、用語統制と0.00秒同期でカザフ語（kk-KZ）およびロシア語（ru-RU）へ正確にローカライズする法人向けSaaS。カザフスタン法人 IE Bek Lira 運営。" />
+  <link rel="alternate" hreflang="en" href="https://bagaopt.kz/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://bagaopt.kz/zh/" />
+  <link rel="alternate" hreflang="ja" href="https://bagaopt.kz/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://bagaopt.kz/ko/" />
+  <link rel="alternate" hreflang="x-default" href="https://bagaopt.kz/" />
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --bg-elevated: #0f1626;
+      --card: #131b2e;
+      --card-hover: #18223a;
+      --border: #23304d;
+      --border-strong: #33466f;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --accent2: #10b981;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --code-bg: #070b14;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at 18% 0%, rgba(59, 130, 246, 0.12), transparent 38%),
+                  radial-gradient(circle at 82% 8%, rgba(16, 185, 129, 0.08), transparent 34%),
+                  var(--bg);
+      color: var(--text);
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", system-ui, -apple-system, sans-serif;
+      line-height: 1.75;
+    }
+    a { color: inherit; }
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+    .topbar {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(11, 15, 25, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    header { padding: 16px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .logo { font-size: 20px; font-weight: 800; color: #fff; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; }
+    .logo-mark {
+      width: 30px; height: 30px; border-radius: 8px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      display: inline-flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; color: #fff;
+    }
+    .logo span { color: var(--accent); }
+    nav { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; }
+    nav a:hover { color: #fff; }
+    .lang-switcher {
+      display: inline-flex; align-items: center; gap: 4px;
+      background: var(--code-bg); border: 1px solid var(--border); border-radius: 8px; padding: 4px;
+    }
+    .lang-switcher a { color: var(--muted); text-decoration: none; font-size: 12px; font-weight: 700; padding: 4px 8px; border-radius: 6px; }
+    .lang-switcher a:hover { color: #fff; background: var(--card-hover); }
+    .lang-switcher a.active { background: var(--accent); color: #fff; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(16, 185, 129, 0.12); color: var(--accent2);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 600;
+    }
+    .hero { padding: 64px 0 42px; text-align: center; }
+    .hero h1 { font-size: clamp(27px, 4.3vw, 40px); line-height: 1.28; max-width: 920px; margin: 18px auto; font-weight: 800; }
+    .hero p { font-size: 16.5px; color: var(--muted); max-width: 780px; margin: 0 auto 28px; }
+    .cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 14px; border: 1px solid transparent;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary { background: var(--card); color: var(--text); border-color: var(--border); }
+    .btn-secondary:hover { background: var(--card-hover); border-color: var(--border-strong); }
+    .kpi-strip {
+      margin: 38px auto 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 14px; max-width: 920px;
+    }
+    .kpi-pill { background: rgba(19, 27, 46, 0.78); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; text-align: left; }
+    .kpi-pill strong { display: block; font-size: 20px; color: #fff; }
+    .kpi-pill span { font-size: 12.5px; color: var(--muted); }
+    section { padding: 48px 0; }
+    .section-title { font-size: 27px; font-weight: 800; text-align: center; margin-bottom: 10px; }
+    .section-sub { text-align: center; color: var(--muted); max-width: 750px; margin: 0 auto 30px; font-size: 15px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; }
+    .card h3 { font-size: 18px; margin-bottom: 8px; color: #fff; }
+    .card p { color: var(--muted); font-size: 14px; }
+    .metric { font-size: 25px; font-weight: 800; color: var(--accent2); margin-bottom: 6px; }
+    .playground { background: var(--bg-elevated); border: 1px solid var(--border-strong); border-radius: 18px; padding: 26px; }
+    pre.json-box {
+      background: var(--code-bg); border: 1px solid var(--border); border-radius: 12px; padding: 16px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; color: #93c5fd; overflow-x: auto; white-space: pre;
+    }
+    footer {
+      border-top: 1px solid var(--border); padding: 34px 0 42px; text-align: center;
+      color: var(--muted); font-size: 13.5px; margin-top: 24px;
+    }
+    footer a { color: #60a5fa; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <header>
+        <a href="/ja/" class="logo">
+          <span class="logo-mark">B</span>
+          <span>BAGA<span>OPT</span> AI Platform</span>
+        </a>
+        <nav aria-label="メインナビゲーション">
+          <a href="#quality">3段階品質検査</a>
+          <a href="#specs">技術仕様</a>
+          <a href="/bridge/">Asia Bridge (EN)</a>
+          <a href="/showcase/">導入・検証事例</a>
+          <a href="/open-source/">Open Source</a>
+        </nav>
+        <div class="lang-switcher" aria-label="言語切り替え">
+          <a href="/" lang="en">EN</a>
+          <a href="/zh/" lang="zh-Hans">中文</a>
+          <a href="/ja/" class="active" lang="ja">日本語</a>
+          <a href="/ko/" lang="ko">한국어</a>
+        </div>
+      </header>
+    </div>
+  </div>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge">日本 ↔ カザフスタン・中央アジア 技術教育・出版ローカライズ連携 (18+ 法人向け SaaS)</span>
+      <h1>日本語のエンジニアリング動画・専門書を<br />0.00秒の同期精度でカザフ語・ロシア語へ</h1>
+      <p>
+        <strong>BAGAOPT AI Platform</strong>（運営：カザフスタン法人 <strong>IE Bek Lira</strong>）は、日本の製造業向け技術研修動画、カイゼン教育教材、専門書籍を、専門用語を崩さずにカザフ語（kk-KZ）およびロシア語（ru-RU）へ高精度にローカライズする B2B SaaS プラットフォームです。AIによる下処理と専門家による厳格な編集校正を組み合わせ、実務に耐える品質を提供します。
+      </p>
+      <div class="cta-row">
+        <a href="/#workspace-request" class="btn btn-primary">法人ワークスペースを申請</a>
+        <a href="/#interactive-demo" class="btn btn-secondary">英語メインサイトでデモを見る</a>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="kpi-pill">
+          <strong>0.00秒 ズレなし</strong>
+          <span>音節単位の等時圧縮による完全同期 (0.98x–1.01x)</span>
+        </div>
+        <div class="kpi-pill">
+          <strong>3段階 OTK 検査</strong>
+          <span>200語以上の用語固定・FFprobe音響検査・盲検監査</span>
+        </div>
+        <div class="kpi-pill">
+          <strong>1080p 図表翻訳</strong>
+          <span>設計図や端末画面の視認性を維持した高精度オーバーレイ</span>
+        </div>
+        <div class="kpi-pill">
+          <strong>国際クラウド基盤</strong>
+          <span>AWS Activate / ElevenLabs / MongoDB 認定環境</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="quality">
+      <h2 class="section-title">日本の企業・出版社が求める「正確性」への3つの保証</h2>
+      <p class="section-sub">中央アジア市場では、日本語の専門知識を現地の技術者や学習者へ正確に届ける基盤が不足しています。BAGAOPT は決定論的な品質ゲートにより、機械翻訳特有の誤訳を防ぎます。</p>
+      <div class="grid">
+        <div class="card">
+          <div class="metric">用語固定 (Glossary)</div>
+          <h3>1. 専門用語・安全基準の厳格管理</h3>
+          <p>製造現場の安全規則、規格名称、ソフトウェア用語を事前に200語以上の辞書としてロックし、翻訳時の表記揺れや誤変換を防止します。</p>
+        </div>
+        <div class="card">
+          <div class="metric">音響・字幕検査</div>
+          <h3>2. FFprobe による音響・視覚の自動検証</h3>
+          <p>元音声の背景音圧を自動で適切に制御（ダッキング）し、字幕の重複やフレーム欠落がないかを技術スクリプトで全件検証します。</p>
+        </div>
+        <div class="card">
+          <div class="metric">AI + 人間校正</div>
+          <h3>3. 出版・学術分野向けのハイブリッド校正</h3>
+          <p>人文・社会科学・技術書の翻訳支援においては、AIによる一次構造化に加えて人間の専門編集者が文脈と敬意表現を最終確認します。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="specs">
+      <div class="playground">
+        <h2 class="section-title" style="margin-bottom:12px;">共通プラットフォーム仕様（欧米・アジア統一プロダクト）</h2>
+        <p class="section-sub" style="margin-bottom:20px;">欧米クラウド各社のスタートアッププログラム（AWS Activate、ElevenLabs、MongoDB、Mixpanel、Algolia、Sentry）で稼働中の同一基盤を、日・カザフスタン連携向けに最適化しています。</p>
+        <pre class="json-box">{
+  "platform": "BAGAOPT AI Platform (https://bagaopt.kz/ja/)",
+  "operator": "IE Bek Lira (カザフスタン共和国 登録番号: 800124402490)",
+  "target_languages": ["Kazakh (kk-KZ)", "Russian (ru-RU)"],
+  "quality_gates": ["Pre-TTS Glossary Lock", "FFprobe 5-Gate Acoustic Check", "Human Editorial Review"],
+  "pricing_tiers_usd": { "Starter": 49, "Pro_Team": 199, "Enterprise_RnD": 499 },
+  "contact": "founder@bagaopt.kz"
+}</pre>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>BAGAOPT AI Platform • 法人向け B2B SaaS (18歳以上限定) • 運営：IE Bek Lira (カザフスタン共和国 登録番号 800124402490) • founder@bagaopt.kz</strong></p>
+      <p style="margin-top:8px;">
+        <a href="/">English (Main)</a> •
+        <a href="/bridge/">Asia Bridge</a> •
+        <a href="/zh/">中文</a> •
+        <a href="/ko/">한국어</a> •
+        <a href="/terms.html">利用規約</a> •
+        <a href="/privacy.html">プライバシーポリシー</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

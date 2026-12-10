@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BAGAOPT AI 平台 (bagaopt.kz) | 面向中亚市场的工程视频等时本地化与 AI 语音考评 B2B SaaS</title>
+  <meta name="description" content="BAGAOPT AI 平台：专注于将中文及国际工程培训视频、技术文档与数字课程以 0.0 秒音画漂移精准本地化为哈萨克语 (kk-KZ) 与俄语 (ru-RU)。由哈萨克斯坦 IE Bek Lira 企业运营。" />
+  <link rel="alternate" hreflang="en" href="https://bagaopt.kz/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://bagaopt.kz/zh/" />
+  <link rel="alternate" hreflang="ja" href="https://bagaopt.kz/ja/" />
+  <link rel="alternate" hreflang="ko" href="https://bagaopt.kz/ko/" />
+  <link rel="alternate" hreflang="x-default" href="https://bagaopt.kz/" />
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --bg-elevated: #0f1626;
+      --card: #131b2e;
+      --card-hover: #18223a;
+      --border: #23304d;
+      --border-strong: #33466f;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --accent2: #10b981;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --code-bg: #070b14;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at 18% 0%, rgba(59, 130, 246, 0.12), transparent 38%),
+                  radial-gradient(circle at 82% 8%, rgba(16, 185, 129, 0.08), transparent 34%),
+                  var(--bg);
+      color: var(--text);
+      font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+      line-height: 1.72;
+    }
+    a { color: inherit; }
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+    .topbar {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(11, 15, 25, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    header { padding: 16px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .logo { font-size: 20px; font-weight: 800; color: #fff; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; }
+    .logo-mark {
+      width: 30px; height: 30px; border-radius: 8px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      display: inline-flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900; color: #fff;
+    }
+    .logo span { color: var(--accent); }
+    nav { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; }
+    nav a:hover { color: #fff; }
+    .lang-switcher {
+      display: inline-flex; align-items: center; gap: 4px;
+      background: var(--code-bg); border: 1px solid var(--border); border-radius: 8px; padding: 4px;
+    }
+    .lang-switcher a { color: var(--muted); text-decoration: none; font-size: 12px; font-weight: 700; padding: 4px 8px; border-radius: 6px; }
+    .lang-switcher a:hover { color: #fff; background: var(--card-hover); }
+    .lang-switcher a.active { background: var(--accent); color: #fff; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(16, 185, 129, 0.12); color: var(--accent2);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 600;
+    }
+    .hero { padding: 64px 0 42px; text-align: center; }
+    .hero h1 { font-size: clamp(28px, 4.5vw, 42px); line-height: 1.25; max-width: 900px; margin: 18px auto; font-weight: 800; }
+    .hero p { font-size: 17px; color: var(--muted); max-width: 780px; margin: 0 auto 28px; }
+    .cta-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 14px;
+      border: 1px solid transparent; cursor: pointer;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary { background: var(--card); color: var(--text); border-color: var(--border); }
+    .btn-secondary:hover { background: var(--card-hover); border-color: var(--border-strong); }
+    .kpi-strip {
+      margin: 38px auto 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; max-width: 920px;
+    }
+    .kpi-pill { background: rgba(19, 27, 46, 0.78); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; text-align: left; }
+    .kpi-pill strong { display: block; font-size: 20px; color: #fff; }
+    .kpi-pill span { font-size: 12.5px; color: var(--muted); }
+    section { padding: 48px 0; }
+    .section-title { font-size: 28px; font-weight: 800; text-align: center; margin-bottom: 10px; }
+    .section-sub { text-align: center; color: var(--muted); max-width: 740px; margin: 0 auto 30px; font-size: 15px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; }
+    .card h3 { font-size: 18px; margin-bottom: 8px; color: #fff; }
+    .card p { color: var(--muted); font-size: 14px; }
+    .metric { font-size: 26px; font-weight: 800; color: var(--accent2); margin-bottom: 6px; }
+    .playground { background: var(--bg-elevated); border: 1px solid var(--border-strong); border-radius: 18px; padding: 26px; }
+    pre.json-box {
+      background: var(--code-bg); border: 1px solid var(--border); border-radius: 12px; padding: 16px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; color: #93c5fd; overflow-x: auto; white-space: pre;
+    }
+    .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .price-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 26px; }
+    .price-amount { font-size: 34px; font-weight: 800; color: #fff; margin: 8px 0; }
+    .price-amount span { font-size: 14px; color: var(--muted); font-weight: 500; }
+    .feature-list { list-style: none; display: flex; flex-direction: column; gap: 8px; margin-top: 12px; font-size: 14px; color: #cbd5e1; }
+    footer {
+      border-top: 1px solid var(--border); padding: 34px 0 42px; text-align: center;
+      color: var(--muted); font-size: 13.5px; margin-top: 24px;
+    }
+    footer a { color: #60a5fa; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <header>
+        <a href="/zh/" class="logo">
+          <span class="logo-mark">B</span>
+          <span>BAGA<span>OPT</span> AI Platform</span>
+        </a>
+        <nav aria-label="主导航">
+          <a href="#pipeline">核心能力</a>
+          <a href="#architecture">模型与架构</a>
+          <a href="#pricing">SaaS 方案</a>
+          <a href="/bridge/">亚太桥梁 (EN)</a>
+          <a href="/showcase/">案例展示</a>
+        </nav>
+        <div class="lang-switcher" aria-label="语言切换">
+          <a href="/" lang="en">EN</a>
+          <a href="/zh/" class="active" lang="zh-Hans">中文</a>
+          <a href="/ja/" lang="ja">日本語</a>
+          <a href="/ko/" lang="ko">한국어</a>
+        </div>
+      </header>
+    </div>
+  </div>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge">数字丝绸之路 • 中国 ↔ 哈萨克斯坦与中亚企业级本地化平台 (18+ B2B SaaS)</span>
+      <h1>面向中亚市场的工程视频等时配音与多语言 AI 本地化 SaaS 平台</h1>
+      <p>
+        <strong>BAGAOPT AI Platform</strong>（由哈萨克斯坦合法企业 <strong>IE Bek Lira</strong> 运营）帮助中国科技企业、制造厂商、出版机构及职业教育团队，将中文技术视频、产品手册与数字课程以 <strong>0.00 秒时间轴漂移</strong> 直接本地化为哈萨克语（kk-KZ）与俄语（ru-RU），无需经过英语中转，彻底消除工程术语失真。
+      </p>
+      <div class="cta-row">
+        <a href="/#workspace-request" class="btn btn-primary">申请企业工作区</a>
+        <a href="/#interactive-demo" class="btn btn-secondary">体验英文主站在线演示</a>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="kpi-pill">
+          <strong>0.00s 漂移</strong>
+          <span>音节级等时对齐压缩 (0.98x–1.01x)</span>
+        </div>
+        <div class="kpi-pill">
+          <strong>直译无中转</strong>
+          <span>中文 → 哈萨克语 / 俄语原生直译</span>
+        </div>
+        <div class="kpi-pill">
+          <strong>三道质检 (OTK)</strong>
+          <span>200+ 术语锁定、FFprobe 声学压低、盲审校对</span>
+        </div>
+        <div class="kpi-pill">
+          <strong>国际云底座</strong>
+          <span>已获 AWS Activate 与 ElevenLabs 官方生态支持</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="pipeline">
+      <h2 class="section-title">为什么传统机器翻译在工程与出版领域频频失效？</h2>
+      <p class="section-sub">哈萨克语和俄语的技术句式通常比中文或英文长 25%–30%。BAGAOPT 通过确定性流水线解决配音超长与术语错译难题。</p>
+      <div class="grid">
+        <div class="card">
+          <div class="metric">0.0s 对齐</div>
+          <h3>1. 音节感知等时压缩</h3>
+          <p>在合成语音前先完成目标语文本的音节节奏校准，使 Eleven v3 合成的哈萨克语和俄语配音严格贴合原片说话时间窗。</p>
+        </div>
+        <div class="card">
+          <div class="metric">1080p PIL</div>
+          <h3>2. 图表与终端画面本地化</h3>
+          <p>保留原始工程演示与设备操作画面，自动在架构图、命令行界面与工业安全图纸上叠加高对比度本地化标注层。</p>
+        </div>
+        <div class="card">
+          <div class="metric">Qwen + GLM</div>
+          <h3>3. 适配中国大模型生态</h3>
+          <p>面向阿里云 Model Studio（通义千问 Qwen）、智谱 GLM 与 BytePlus ModelArk 工作流设计，兼顾中文语境理解与专业词表锁定。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="architecture">
+      <div class="playground">
+        <h2 class="section-title" style="margin-bottom:12px;">统一技术架构与国际生态背书</h2>
+        <p class="section-sub" style="margin-bottom:20px;">同一套经过西方云与 AI 生态验证的生产系统（AWS Activate、ElevenLabs 33M 额度、MongoDB、Mixpanel、Algolia、Sentry），原生服务中国—中亚双边技术与内容出海。</p>
+        <pre class="json-box">{
+  "platform": "BAGAOPT AI Platform (https://bagaopt.kz/zh/)",
+  "operator": "IE Bek Lira (哈萨克斯坦注册号: 800124402490)",
+  "pipeline": "中文源视频/文档 -> OCR/ASR -> 术语锁定直译 (Qwen/GLM) -> Eleven v3 等时配音 (kk-KZ / ru-RU)",
+  "quality_gates": ["Glossary Lock (200+ 工程词条)", "FFprobe 5-Gate 声学检验", "3-Gate 自动化 OTK"],
+  "contact": "founder@bagaopt.kz"
+}</pre>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2 class="section-title">透明的 B2B SaaS 订阅方案（统一国际定价）</h2>
+      <p class="section-sub">与主站完全一致的企业级自助工作区方案（仅限 18+ 企业、高校及研发团队）。</p>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>Starter 入门版</h3>
+          <div class="price-amount">$49<span>/月</span></div>
+          <ul class="feature-list">
+            <li>✓ 每月 120 分钟 0.0s 等时视频本地化</li>
+            <li>✓ Eleven v3 (kk-KZ / ru-RU) + Flash v2.5</li>
+            <li>✓ 1 个对话式 AI 技术考核机器人</li>
+          </ul>
+        </div>
+        <div class="price-card" style="border-color:var(--accent);">
+          <h3>Pro Team 专业团队版</h3>
+          <div class="price-amount">$199<span>/月</span></div>
+          <ul class="feature-list">
+            <li>✓ 每月 600 分钟 0.0s 等时视频本地化</li>
+            <li>✓ 200+ 工程词条 Glossary Lock 锁定</li>
+            <li>✓ REST API 与异步 Webhook 回调</li>
+          </ul>
+        </div>
+        <div class="price-card">
+          <h3>Enterprise R&amp;D 企业研发版</h3>
+          <div class="price-amount">$499<span>/月</span></div>
+          <ul class="feature-list">
+            <li>✓ 每月 1,800 分钟大规模本地化配额</li>
+            <li>✓ 经书面授权的专属讲师声音克隆流程</li>
+            <li>✓ 三道 OTK 质检 SLA 与完整审计日志</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>BAGAOPT AI Platform • 企业级 B2B SaaS (18+) • 运营方：IE Bek Lira (哈萨克斯坦共和国注册号 800124402490) • founder@bagaopt.kz</strong></p>
+      <p style="margin-top:8px;">
+        <a href="/">English (主站)</a> •
+        <a href="/bridge/">Asia Bridge</a> •
+        <a href="/ja/">日本語</a> •
+        <a href="/ko/">한국어</a> •
+        <a href="/terms.html">服务条款</a> •
+        <a href="/privacy.html">隐私政策</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
